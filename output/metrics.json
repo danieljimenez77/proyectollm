@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "generado_en": "2026-05-18 23:59:50",
+    "fuente": "C:\\Users\\danie\\Documents\\proyecto_llm\\output\\journeys.csv",
+    "total_registros": 220,
+    "total_personas": 220,
+    "rango_fechas": {
+      "inicio": "2025-03-10",
+      "fin": "2025-03-16",
+      "n_dias": 7
+    }
+  },
+  "trafico": {
+    "total_visitantes_semana": 220,
+    "media_visitantes_dia": 31.4,
+    "visitantes_por_dia": [
+      {
+        "visit_date": "2025-03-10",
+        "visitantes": 32,
+        "dia_semana": "Monday"
+      },
+      {
+        "visit_date": "2025-03-11",
+        "visitantes": 28,
+        "dia_semana": "Tuesday"
+      },
+      {
+        "visit_date": "2025-03-12",
+        "visitantes": 37,
+        "dia_semana": "Wednesday"
+      },
+      {
+        "visit_date": "2025-03-13",
+        "visitantes": 22,
+        "dia_semana": "Thursday"
+      },
+      {
+        "visit_date": "2025-03-14",
+        "visitantes": 36,
+        "dia_semana": "Friday"
+      },
+      {
+        "visit_date": "2025-03-15",
+        "visitantes": 25,
+        "dia_semana": "Saturday"
+      },
+      {
+        "visit_date": "2025-03-16",
+        "visitantes": 40,
+        "dia_semana": "Sunday"
+      }
+    ],
+    "visitantes_por_hora": [
+      {
+        "hour_of_day": 9,
+        "visitantes_unicos_hora": 1
+      },
+      {
+        "hour_of_day": 10,
+        "visitantes_unicos_hora": 5
+      },
+      {
+        "hour_of_day": 11,
+        "visitantes_unicos_hora": 30
+      },
+      {
+        "hour_of_day": 12,
+        "visitantes_unicos_hora": 34
+      },
+      {
+        "hour_of_day": 13,
+        "visitantes_unicos_hora": 28
+      },
+      {
+        "hour_of_day": 14,
+        "visitantes_unicos_hora": 5
+      },
+      {
+        "hour_of_day": 15,
+        "visitantes_unicos_hora": 8
+      },
+      {
+        "hour_of_day": 16,
+        "visitantes_unicos_hora": 25
+      },
+      {
+        "hour_of_day": 17,
+        "visitantes_unicos_hora": 27
+      },
+      {
+        "hour_of_day": 18,
+        "visitantes_unicos_hora": 30
+      },
+      {
+        "hour_of_day": 19,
+        "visitantes_unicos_hora": 23
+      },
+      {
+        "hour_of_day": 20,
+        "visitantes_unicos_hora": 4
+      }
+    ],
+    "dia_mas_concurrido": {
+      "fecha": "2025-03-16",
+      "dia_semana": "Sunday",
+      "visitantes": 40
+    },
+    "dia_menos_concurrido": {
+      "fecha": "2025-03-13",
+      "dia_semana": "Thursday",
+      "visitantes": 22
+    },
+    "hora_pico": {
+      "hora": 12,
+      "visitantes_unicos": 34
+    },
+    "hora_valle": {
+      "hora": 9,
+      "visitantes_unicos": 1
+    },
+    "duracion_media_visita_min": 39.7,
+    "duracion_mediana_visita_min": 18.2,
+    "duracion_p90_visita_min": 110.0
+  },
+  "zonas": {
+    "por_zona": [
+      {
+        "zone_id": "Z_UNK",
+        "familia": "desconocida",
+        "total_visitas": 220,
+        "visitantes_unicos": 220,
+        "tasa_parada": 0.477,
+        "dwell_medio_s": 6257.6,
+        "dwell_mediana_s": 1202.0,
+        "dwell_p90_s": 12633.4
+      }
+    ],
+    "top10_secuencias": []
+  },
+  "funil": {
+    "total_entraron": 0,
+    "total_navegacion": 0,
+    "total_seccion": 0,
+    "total_llegaron_caja": 0,
+    "total_sin_caja": 0,
+    "tasa_conversion_caja": 0.0,
+    "pct_conversion": 0.0,
+    "funil_por_caja": [
+      {
+        "zona": "Z_C1",
+        "visitantes": 0,
+        "pct_del_total": 0.0
+      },
+      {
+        "zona": "Z_C2",
+        "visitantes": 0,
+        "pct_del_total": 0.0
+      },
+      {
+        "zona": "Z_C3",
+        "visitantes": 0,
+        "pct_del_total": 0.0
+      },
+      {
+        "zona": "Z_CK",
+        "visitantes": 0,
+        "pct_del_total": 0.0
+      }
+    ],
+    "perfil_sin_caja": {
+      "total": 0,
+      "genero": {},
+      "edad": {},
+      "zonas_mas_visitadas": []
+    },
+    "top5_zonas_dropoff": [
+      {
+        "zona": "Z_UNK",
+        "abandonos": 220
+      }
+    ]
+  },
+  "demograficos": {
+    "distribucion_global": {
+      "genero": {},
+      "edad": {}
+    },
+    "por_hora": [
+      {
+        "hora": 9,
+        "visitantes_total": 1,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 10,
+        "visitantes_total": 5,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 11,
+        "visitantes_total": 30,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 12,
+        "visitantes_total": 34,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 13,
+        "visitantes_total": 28,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 14,
+        "visitantes_total": 5,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 15,
+        "visitantes_total": 8,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 16,
+        "visitantes_total": 25,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 17,
+        "visitantes_total": 27,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 18,
+        "visitantes_total": 30,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 19,
+        "visitantes_total": 23,
+        "genero": {},
+        "edad": {}
+      },
+      {
+        "hora": 20,
+        "visitantes_total": 4,
+        "genero": {},
+        "edad": {}
+      }
+    ],
+    "dwell_por_genero": [],
+    "dwell_por_edad": [],
+    "dwell_por_genero_y_zona": []
+  },
+  "anomalias": {
+    "dia_baseline_inicio": "2025-03-10",
+    "dia_baseline_fin": "2025-03-15",
+    "dia_evaluacion": "2025-03-16",
+    "n_anomalias_trafico": 1,
+    "n_anomalias_dwell": 0,
+    "anomalias_trafico": [
+      {
+        "zone_id": "Z_UNK",
+        "hora": 11,
+        "fecha": "2025-03-16",
+        "visitantes_observados": 6,
+        "media_baseline": 4.0,
+        "std_baseline": 0.6,
+        "desviacion_sigma": 3.16,
+        "delta_absoluto": 2.0,
+        "tipo": "pico_inesperado"
+      }
+    ],
+    "anomalias_dwell": []
+  },
+  "calidad_reconstruccion": {
+    "total_trayectorias": 220,
+    "consistencia_pct": 100.0,
+    "completitud_pct": 0.0,
+    "longitud_media_zonas": 1.0,
+    "longitud_mediana_zonas": 1.0,
+    "longitud_max_zonas": 1,
+    "distribucion_gaps": {
+      "0_20s_normal": 1,
+      "20_60s_plausible": 0,
+      "60_180s_sospechoso": 0,
+      "mas_180s": 0,
+      "media_s": 0.0,
+      "mediana_s": 0.0,
+      "p90_s": 0.0
+    }
+  }
+}

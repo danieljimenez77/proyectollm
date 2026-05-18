@@ -1,0 +1,116 @@
+{
+  "insights": [
+    {
+      "id": "INS_001",
+      "categoria": "trafico",
+      "titulo": "Domingo es el día más concurrido",
+      "observacion": "El domingo 16 de marzo tuvo 40 visitantes, un 28% más que la media semanal de 31.4 visitantes por día",
+      "implicacion": "La tienda debe estar preparada para atender a un mayor número de clientes los domingos",
+      "recomendacion": "Aumentar el personal de atención al cliente los domingos para mejorar la experiencia del cliente",
+      "urgencia": "esta_semana",
+      "confianza": 0.9
+    },
+    {
+      "id": "INS_002",
+      "categoria": "trafico",
+      "titulo": "Jueves es el día menos concurrido",
+      "observacion": "El jueves 13 de marzo tuvo 22 visitantes, un 30% menos que la media semanal de 31.4 visitantes por día",
+      "implicacion": "La tienda puede aprovechar este día para realizar tareas de mantenimiento o capacitación del personal",
+      "recomendacion": "Programar tareas de mantenimiento o capacitación del personal los jueves para minimizar el impacto en la atención al cliente",
+      "urgencia": "esta_semana",
+      "confianza": 0.8
+    },
+    {
+      "id": "INS_003",
+      "categoria": "trafico",
+      "titulo": "La hora pico es a las 12 del mediodía",
+      "observacion": "La hora pico tuvo 34 visitantes únicos, un 22% más que la media semanal de 28 visitantes por hora",
+      "implicacion": "La tienda debe estar preparada para atender a un mayor número de clientes durante la hora pico",
+      "recomendacion": "Aumentar el personal de atención al cliente durante la hora pico para mejorar la experiencia del cliente",
+      "urgencia": "esta_semana",
+      "confianza": 0.85
+    },
+    {
+      "id": "INS_004",
+      "categoria": "anomalia",
+      "titulo": "Anomalía en el tráfico el domingo 16 de marzo",
+      "observacion": "Se detectó un pico inesperado de 6 visitantes a las 11 del domingo 16 de marzo, un 3.16 desviación estándar por encima de la media",
+      "implicacion": "La anomalía puede indicar un problema con la señalización o la accesibilidad de la tienda",
+      "recomendacion": "Investigar la causa de la anomalía y tomar medidas para mejorar la señalización o la accesibilidad de la tienda",
+      "urgencia": "inmediata",
+      "confianza": 0.95
+    },
+    {
+      "id": "INS_005",
+      "categoria": "zona",
+      "titulo": "La zona Z_UNK es la más visitada",
+      "observacion": "La zona Z_UNK tuvo 220 visitantes, un 100% de la totalidad de visitantes",
+      "implicacion": "La zona Z_UNK es la más popular y debe ser objeto de especial atención para mejorar la experiencia del cliente",
+      "recomendacion": "Realizar un análisis detallado de la zona Z_UNK para identificar oportunidades de mejora",
+      "urgencia": "esta_semana",
+      "confianza": 0.9
+    },
+    {
+      "id": "INS_006",
+      "categoria": "zona",
+      "titulo": "La zona Z_UNK tiene un dwell medio de 6257.6 segundos",
+      "observacion": "La zona Z_UNK tiene un dwell medio de 6257.6 segundos, un 1202.0 segundos de mediana y un 12633.4 segundos de p90",
+      "implicacion": "La zona Z_UNK tiene un tiempo de permanencia significativo y debe ser objeto de especial atención para mejorar la experiencia del cliente",
+      "recomendacion": "Realizar un análisis detallado de la zona Z_UNK para identificar oportunidades de mejora",
+      "urgencia": "esta_semana",
+      "confianza": 0.85
+    },
+    {
+      "id": "INS_007",
+      "categoria": "funil",
+      "titulo": "No hay datos de conversión",
+      "observacion": "No hay datos de conversión disponibles",
+      "implicacion": "La tienda no tiene información sobre la conversión de visitantes en clientes",
+      "recomendacion": "Implementar un sistema de seguimiento de conversión para mejorar la comprensión de la experiencia del cliente",
+      "urgencia": "esta_semana",
+      "confianza": 0.8
+    },
+    {
+      "id": "INS_008",
+      "categoria": "demografico",
+      "titulo": "No hay datos demográficos",
+      "observacion": "No hay datos demográficos disponibles",
+      "implicacion": "La tienda no tiene información sobre la demografía de los visitantes",
+      "recomendacion": "Implementar un sistema de recopilación de datos demográficos para mejorar la comprensión de la experiencia del cliente",
+      "urgencia": "esta_semana",
+      "confianza": 0.8
+    },
+    {
+      "id": "INS_009",
+      "categoria": "calidad_reconstruccion",
+      "titulo": "La calidad de la reconstrucción es del 100%",
+      "observacion": "La calidad de la reconstrucción es del 100%, con una consistencia del 100% y una completitud del 0%",
+      "implicacion": "La calidad de la reconstrucción es alta, pero la completitud es baja",
+      "recomendacion": "Mejorar la completitud de la reconstrucción para mejorar la comprensión de la experiencia del cliente",
+      "urgencia": "esta_semana",
+      "confianza": 0.85
+    },
+    {
+      "id": "INS_010",
+      "categoria": "calidad_reconstruccion",
+      "titulo": "La longitud media de las zonas es de 1.0",
+      "observacion": "La longitud media de las zonas es de 1.0, con una mediana de 1.0 y una longitud máxima de 1",
+      "implicacion": "La longitud de las zonas es muy corta",
+      "recomendacion": "Mejorar la longitud de las zonas para mejorar la comprensión de la experiencia del cliente",
+      "urgencia": "esta_semana",
+      "confianza": 0.8
+    }
+  ],
+  "resumen_ejecutivo": [
+    "La tienda debe estar preparada para atender a un mayor número de clientes los domingos y durante la hora pico",
+    "La zona Z_UNK es la más visitada y debe ser objeto de especial atención para mejorar la experiencia del cliente",
+    "La tienda no tiene información sobre la conversión de visitantes en clientes y debe implementar un sistema de seguimiento de conversión"
+  ],
+  "_meta": {
+    "estrategia": "B",
+    "modelo": "llama-3.3-70b-versatile",
+    "idioma": "es",
+    "tiempo_generacion_s": 4.4,
+    "tokens_prompt_aprox": 877
+  }
+}
